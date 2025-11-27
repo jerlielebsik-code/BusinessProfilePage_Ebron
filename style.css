@@ -1,0 +1,121 @@
+/* General */
+ body {
+     font-family: Times New Roman,serif;
+     margin: 0;
+     padding: 0;
+     line-height: 1.5;
+     background-color: lightgray;
+     color:black ;
+     text-align:left;
+ }
+ /* Header */
+ .header {
+     background:  lavender;
+     color: black;
+     text-align: center;
+     padding: 20px 20px;
+ }
+.header-image{
+    width:190x;
+    height:190px;
+    border-radius:50%;
+    box-shadow:0.10px;
+    margin-bottom:20px;
+    align-items:center;
+} 
+.bussiness{
+     font-size: 3.5em;
+     margin: 0;
+    text-align:right;
+    line-height: 0.1;
+    
+    
+ }
+ .tagline {
+     font-family: calibri,serif;
+     font-size: 0 em;
+     margin: 0;
+     text-align:left;
+ 
+ }
+ /* Sections */
+ .section {
+    padding: 40px 20px;
+     max-width: 900px;
+     margin: auto;
+     text-align:center;
+ }
+
+ /* Descriptions */
+ .descriptions{
+     background: lightpink;
+     border-radius: 10px;
+     box-shadow: 0 8px 8px rgba(0,0,0,0.1);
+     margin-bottom: 20px;
+     text-align:center;
+     padding: 10px;
+ }
+ /* Description  */
+ .description{
+     background: white;
+     border-radius: 10px;
+     box-shadow: 0 0px 0px rgba(0,0,0,0.0);
+     margin: auto;
+     padding: 2px;
+     text-align: left;
+     word-spacing: 2px;
+ }
+/* Services */
+ .services{
+     background: lightpink;
+     margin-bottom: 10px;
+     border-radius: 10px;
+     text-align:center;
+     box-shadow:0 8px 10px rgba(0,0,0,0.1);
+     
+ }
+ .service{
+     background: white;
+     border-radius: 10px;
+     box-shadow: 0 8px 10px rgba(0,0,0,0.1);
+     margin-bottom: 20px;
+     padding: 2px;
+     align-text: left ;
+ }
+.container{
+    display: flex;
+    
+    align-items: center;
+    margin: auto;
+    gap: 10px;
+}
+.image{
+    width:490x;
+    height:180px;
+    border-radius:10%;
+   
+}
+.contacts{
+     background: lightpink;
+     border-radius: 10px;
+     text-align: center;
+    box-shadow: 0 8px 10px rgba(0,0,0,0.1)
+}
+/* Contact */
+ .contact {
+     background: white;
+     text-align: left;
+     border-radius: 10px;
+     box-shadow: 0 10px 10px rgba(0,0,0,0.1);
+     margin-bottom: 10px;
+     padding: 10px
+     
+ }
+/* Footer */
+ .footer {
+     background: lavender;
+     border-radius: 20px;
+     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+     margin-bottom: 20px;
+     text-align:center;
+
